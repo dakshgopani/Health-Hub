@@ -1,259 +1,314 @@
-# HealthHub
+<p align="center">
+  <img src="https://github.com/dakshgopani/Health-Hub/blob/main/assets/logo/LOGO_HH_README.png" alt="HealthHub Logo" width="84" height="84" />
+</p>
+<h1 align="center">HealthHub</h1>
 
+<p align="center">
+  <strong>Your next step in care.</strong>
+</p>
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Last Commit](https://img.shields.io/github/last-commit/dakshgopani/Health-Hub)](https://github.com/dakshgopani/Health-Hub/commits/main)
+<p align="center">
+  A unified AI-powered healthcare platform — explore symptoms, manage medical records, connect with doctors, and access essential healthcare tools in one place.
+</p>
 
-**A unified healthcare platform that provides AI-driven diagnostics, secure medical records, and essential health services in one integrated application.**
+<p align="center">
+  <a href="https://healthub-web.vercel.app">
+    <img src="https://img.shields.io/badge/Live_Demo-Try_HealthHub-7C3AED?style=for-the-badge" alt="Live Demo" />
+  </a>
+  <a href="https://github.com/dakshgopani/Health-Hub/stargazers">
+    <img src="https://img.shields.io/github/stars/dakshgopani/Health-Hub?style=for-the-badge&color=yellow" alt="GitHub Stars" />
+  </a>
+  <a href="https://github.com/dakshgopani/Health-Hub/commits/main">
+    <img src="https://img.shields.io/github/last-commit/dakshgopani/Health-Hub?style=for-the-badge" alt="Last Commit" />
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-purple?style=for-the-badge" alt="MIT License" />
+  </a>
+</p>
 
-## Live Demo
+<p align="center">
+  <a href="#quick-start">Quick Start</a> •
+  <a href="#features">Features</a> •
+  <a href="#product-promo">Product Promo</a> •
+  <a href="#app-screenshots">Screenshots</a> •
+  <a href="#architecture">Architecture</a> •
+  <a href="#technology-stack">Tech Stack</a> •
+  <a href="CONTRIBUTING.md">Contributing</a>
+</p>
 
-[Try HealthHub](https://healthub-web.vercel.app) - Experience the future of healthcare.
+<p align="center">
+  <strong><a href="https://healthub-web.vercel.app">Explore HealthHub</a> · <a href="https://youtu.be/y_9DbBk0twQ">Watch the product demo</a></strong>
+</p>
+
+---
+
+## Why HealthHub?
+
+A health question starts in a search tab. Your prescription is buried in a message. Your doctor's number is somewhere in your contacts.
+
+**Healthcare shouldn't feel this fragmented.**
+
+HealthHub brings symptom assessment, medical records, doctor discovery, telemedicine, medicine assistance, and emergency-service workflows together in a single application. The goal is simple: help people navigate their next step in care without switching between disconnected tools.
+
+---
+
+## Features
+
+- **AI-Powered Symptom Assessment**: Explore possible conditions with an interactive symptom checker powered by Naive Bayes, SVM, and Random Forest models, with model confidence scores.
+- **Medical Vault**: Manage medical records with IPFS integration and time-limited sharing codes for controlled doctor access.
+- **MediBot — Health Assistant**: Ask health-related questions through a conversational assistant powered by Google Generative AI, with conversation history and health-topic restrictions.
+- **Doctor Discovery & Telemedicine**: Browse doctors, book appointments, and explore video consultations through Agora RTC.
+- **Medicine Scanner & Recommender**: Scan medicine labels or codes and explore AI-generated medication information and OTC suggestions.
+- **Health Quizzes**: Build health awareness through interactive quizzes and a reward system.
+- **Nearby Hospitals**: Discover healthcare facilities using GPS and OpenStreetMap.
+- **Emergency & Community Tools**: Explore ambulance booking, blood donation requests, and donor rewards through integrated prototype workflows.
+
+---
+
+## Product Promo
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=y_9DbBk0twQ">
+    <img src="https://img.youtube.com/vi/y_9DbBk0twQ/hqdefault.jpg" alt="Watch the HealthHub product demo on YouTube" width="640" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=y_9DbBk0twQ"><strong>▶ Watch the product demo on YouTube</strong></a>
+</p>
+
+---
+
+## Quick Start
+
+### Prerequisites
+
+- Flutter SDK compatible with Dart 3.4.1 or higher
+- Dart SDK 3.4.1 or higher
+- A configured Firebase project
+- Android Studio or VS Code with Flutter/Dart extensions
+- A supported device, emulator, or browser
+
+### Install & Run
+
+```sh
+git clone https://github.com/dakshgopani/Health-Hub.git
+cd Health-Hub
+flutter pub get
+```
+
+Configure Firebase and the required API integrations before running the app. See [Configuration](#configuration).
+
+```sh
+# Android
+flutter run -d android
+
+# Web
+flutter run -d chrome
+
+# iOS (requires macOS and Xcode)
+flutter run -d ios
+
+# Desktop (on the corresponding supported host OS)
+flutter run -d windows
+# or: flutter run -d macos / flutter run -d linux
+```
+
+Use `flutter devices` to find an available device ID if needed. Platform-specific features may require additional setup.
+
+---
 
 ## App Screenshots
 
 | Onboarding | Home dashboard |
-|:---:|:---:|
-| <img src="assets/screenshots/onboarding.png" alt="HealthHub onboarding screen" width="220"> | <img src="assets/screenshots/home.png" alt="HealthHub home dashboard" width="220"> |
+| :---: | :---: |
+| <img src="assets/screenshots/onboarding.png" alt="HealthHub onboarding screen" width="220" /> | <img src="assets/screenshots/home.png" alt="HealthHub home dashboard" width="220" /> |
 
 | AI disease prediction | Prediction results |
-|:---:|:---:|
-| <img src="assets/screenshots/disease-prediction.png" alt="Disease prediction category selection" width="220"> | <img src="assets/screenshots/prediction-result.png" alt="Disease prediction results" width="220"> |
+| :---: | :---: |
+| <img src="assets/screenshots/disease-prediction.png" alt="Disease prediction category selection" width="220" /> | <img src="assets/screenshots/prediction-result.png" alt="Disease prediction results" width="220" /> |
 
 | Doctor finder | Medicine recommender |
-|:---:|:---:|
-| <img src="assets/screenshots/doctor-search.png" alt="Doctor finder screen" width="220"> | <img src="assets/screenshots/medicine-recommender.png" alt="Medicine recommendation screen" width="220"> |
+| :---: | :---: |
+| <img src="assets/screenshots/doctor-search.png" alt="Doctor finder screen" width="220" /> | <img src="assets/screenshots/medicine-recommender.png" alt="Medicine recommendation screen" width="220" /> |
 
 | Health chatbot | Emergency services |
-|:---:|:---:|
-| <img src="assets/screenshots/health-chatbot.png" alt="Health chatbot screen" width="220"> | <img src="assets/screenshots/emergency-services.png" alt="Emergency services screen" width="220"> |
+| :---: | :---: |
+| <img src="assets/screenshots/health-chatbot.png" alt="Health chatbot screen" width="220" /> | <img src="assets/screenshots/emergency-services.png" alt="Emergency services screen" width="220" /> |
 
-### More Features
+<details>
+<summary><strong>View more screenshots</strong></summary>
 
 | Medical history | Medicine scanner |
-|:---:|:---:|
-| <img src="assets/screenshots/medical-history.png" alt="Medical history screen" width="220"> | <img src="assets/screenshots/medicine-scanner.png" alt="Medicine scanner screen" width="220"> |
+| :---: | :---: |
+| <img src="assets/screenshots/medical-history.png" alt="Medical history screen" width="220" /> | <img src="assets/screenshots/medicine-scanner.png" alt="Medicine scanner screen" width="220" /> |
 
 | Health quiz | Nearby hospitals |
-|:---:|:---:|
-| <img src="assets/screenshots/health-quiz.png" alt="Health quiz screen" width="220"> | <img src="assets/screenshots/nearby-hospitals.png" alt="Nearby hospitals map" width="220"> |
+| :---: | :---: |
+| <img src="assets/screenshots/health-quiz.png" alt="Health quiz screen" width="220" /> | <img src="assets/screenshots/nearby-hospitals.png" alt="Nearby hospitals map" width="220" /> |
 
 | Ambulance booking | Blood donation |
-|:---:|:---:|
-| <img src="assets/screenshots/ambulance-booking.png" alt="Ambulance booking screen" width="220"> | <img src="assets/screenshots/blood-donation.png" alt="Blood donation screen" width="220"> |
+| :---: | :---: |
+| <img src="assets/screenshots/ambulance-booking.png" alt="Ambulance booking screen" width="220" /> | <img src="assets/screenshots/blood-donation.png" alt="Blood donation screen" width="220" /> |
 
-## Overview
+</details>
 
-HealthHub transforms healthcare delivery by combining artificial intelligence, secure data storage, and telemedicine into a single platform. The application addresses critical gaps in healthcare accessibility by providing:
-
-- AI-powered disease prediction through symptom analysis
-- Secure, encrypted storage and sharing of medical records
-- 24/7 virtual health assistance via conversational AI
-- Integrated emergency response services with location-based support
-
-## Key Features
-
-### AI Symptom Checker
-Machine learning models (Naive Bayes, SVM, Random Forest) analyze user-reported symptoms to predict potential diseases with confidence scoring. The system guides users through an interactive symptom assessment process.
-
-### Secure Medical Vault
-Medical records are encrypted and stored using IPFS with SHA-256 encryption. Users can generate time-limited share codes to grant doctors secure access to specific records.
-
-### Health Chatbot
-A conversational AI assistant powered by Google Generative AI that answers health-related questions, provides medical information, and offers guidance. The chatbot maintains conversation history and restricts responses to health topics.
-
-### Medicine Tools
-A comprehensive medication assistance suite:
-- **Pill Scanner**: Identify medications using device camera
-- **Medicine Recommender**: Get AI-powered suggestions for OTC medications
-- **Health Quizzes**: Gamified medical knowledge assessments with reward system
-
-### Doctor Finder & Telemedicine
-Search and book appointments with verified doctors, schedule video consultations through Agora RTC integration, and manage your healthcare interactions within the app.
-
-### Emergency Services
-Integrated emergency response system including:
-- Real-time hospital location mapping
-- GPS-enabled ambulance booking
-- Blood donation and request coordination
-- Reward system for donors
+---
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-  App["Mobile App<br/>Flutter + Dart"] -->|REST + Auth| Auth[Firebase Auth]
-  Auth --> FireStore(("Firestore<br/>User data<br/>Appointments"))
-  
-  App --> Prediction["Symptom Prediction<br/>Naive Bayes, SVM, RF"]
-  Prediction -->|ML API| GenAI[Google Generative AI]
-  
-  App --> Chatbot["Health Chatbot<br/>Gemini 1.5 Flash"]
-  Chatbot --> GenAI
-  
-  App --> Scanner["Medicine Scanner<br/>MobileScanner<br/>QR Code"]
-  Scanner -->|images| Storage(("Firebase Storage<br/>Records<br/>Images"))
-  
-  App --> Telemed["Video Consultation<br/>Agora RTC"]
-  Telemed --> Agora[Agora RTC]
-  
-  App --> Emergency["Emergency Services<br/>GPS,<br/>OpenStreetMap"]
-  Emergency --> MapAPI[OpenStreetMap]
-  Emergency --> Ambulance[Ambulance<br/>Booking System]
-  
-  FireStore --> Storage
-  
-  classDef app fill:#1e293b,stroke:#4A90D9,color:#FFFFFF
-  classDef cloud fill:#0f172a,stroke:#DAA520,color:#FFFFFF
-  classDef external fill:#05101a,stroke:#228B22,color:#FFFFFF
-  class App,Auth app
-  class FireStore,Storage,Prediction,Chatbot,Scanner,Telemed,Emergency cloud
-  class GenAI,Agora,MapAPI,Ambulance external
+    App["Mobile App<br/>Flutter + Dart"] --> Auth[Firebase Auth]
+    Auth --> Firestore[(Firestore)]
+    App --> Prediction["Symptom Prediction<br/>Naive Bayes · SVM · Random Forest"]
+    Prediction -->|ML API| GenAI[Google Generative AI]
+    App --> Chatbot["MediBot<br/>Gemini 1.5 Flash"]
+    Chatbot --> GenAI
+    App --> Scanner["Medicine Scanner<br/>MobileScanner · QR Code"]
+    Scanner -->|Images| Storage[(Firebase Storage)]
+    Firestore --> Storage
+    App --> Telemed[Video Consultation]
+    Telemed --> Agora[Agora RTC]
+    App --> Emergency[Emergency Services]
+    Emergency --> MapAPI[OpenStreetMap]
+    Emergency --> Ambulance[Ambulance Booking System]
+
+    classDef app fill:#1e293b,stroke:#a78bfa,color:#ffffff
+    classDef cloud fill:#0f172a,stroke:#818cf8,color:#ffffff
+    classDef external fill:#172554,stroke:#60a5fa,color:#ffffff
+    class App,Auth app
+    class Firestore,Storage,Prediction,Chatbot,Scanner,Telemed,Emergency cloud
+    class GenAI,Agora,MapAPI,Ambulance external
 ```
+
+---
 
 ## Technology Stack
 
-| Layer | Technology |
-|-------|------------|
-| **Mobile Framework** | Flutter (Android, iOS, Web, Windows, macOS, Linux) |
-| **Language** | Dart 3.4.1+ |
-| **State Management** | Provider pattern |
-| **UI Components** | Cupertino Icons, Font Awesome 5, Curved Navigation Bar |
-| **Cloud Backend** | Firebase (Auth, Firestore, Storage) |
-| **Maps** | OpenStreetMap via flutter_map |
-| **AI/ML** | TensorFlow, Google Generative AI |
-| **Telemedicine** | Agora RTC Engine |
-| **Notifications** | Local & push via workmanager |
-| **Media Processing** | Mobile Scanner, QR code packages |
-| **Data Storage** | Firestore, IPFS integration |
-| **Encryption** | SHA-256, AES |
+| Layer | Technologies |
+| --- | --- |
+| Mobile Framework | Flutter |
+| Language | Dart 3.4.1+ |
+| State Management | Provider |
+| UI Components | Cupertino Icons, Font Awesome 5, Curved Navigation Bar |
+| Authentication & Cloud Backend | Firebase Auth, Firestore, Firebase Storage |
+| AI & Machine Learning | TensorFlow, Naive Bayes, SVM, Random Forest, Google Generative AI |
+| Telemedicine | Agora RTC Engine |
+| Maps & Location | OpenStreetMap, flutter_map, GPS |
+| Notifications & Background Tasks | Local/push notifications, Workmanager |
+| Media Processing | Mobile Scanner, QR code packages |
+| Medical Records & Data Storage | Firestore, IPFS |
+| Cryptography | AES encryption, SHA-256 hashing |
+
+---
 
 ## Project Structure
 
-```
+```text
 lib/
-├── api/              # API service integrations
-├── models/           # Data models (doctors, predictions, symptoms)
-├── screens/          # UI screens
-│   ├── auth/         # Login, signup, onboarding
-│   ├── home/         # Main home screen
+├── api/                         # API integrations
+├── models/                      # Doctors, predictions, symptoms
+├── screens/
+│   ├── auth/                    # Login, signup, onboarding
+│   ├── home/                    # Main dashboard
 │   ├── emergency_services/
 │   ├── doctor_appointment_booking/
 │   ├── medical_history/
 │   ├── medicine/
 │   ├── blood_donation/
-│   └── chatbot.dart  # Chat interface
-├── services/         # Business logic, notifications, payments
-├── widgets/          # Reusable UI components
-├── theme/            # Colors, text styles
+│   └── chatbot.dart             # Chat interface
+├── services/                    # Business logic and integrations
+├── widgets/                     # Reusable UI components
+├── theme/                       # Colors and typography
 ├── firebase_options.dart
 └── main.dart
 
 assets/
-├── csv/              # Doctor data
-├── json/             # Health tips, medicine data, quiz questions
-├── images/           # UI assets, screenshots
-├── icons/            # App icons
-├── fonts/            # Custom fonts
-└── logo/             # App logo
+├── csv/                         # Doctor data
+├── json/                        # Health tips, medicine data, quizzes
+├── images/                      # UI assets
+├── icons/                       # App icons
+├── fonts/                       # Custom fonts
+├── logo/                        # App logo
+└── screenshots/                 # Product screenshots
 
 test/
 └── widget_test.dart
 ```
 
-## Getting Started
-
-### Prerequisites
-
-- Flutter SDK 3.19.0 or higher
-- Dart SDK 3.4.1 or higher
-- Firebase project configured
-- Android Studio or VS Code with Flutter/Dart extensions
-
-### Installation
-
-```bash
-# Clone the repository
-git clone https://github.com/dakshgopani/Health-Hub.git
-cd Health-Hub
-
-# Install dependencies
-flutter pub get
-
-# Configure Firebase
-# Update firebase_options.dart with your Firebase configuration
-# Or use the provided configuration for the medicalapp-8cca9 project
-```
-
-### Running the App
-
-```bash
-# Android
-flutter run -d android
-
-# iOS
-flutter run -d ios
-
-# Web
-flutter run -d chrome
-
-# Windows/macOS/Linux
-flutter run -d windows  # or macos, linux
-```
+---
 
 ## Configuration
 
-### Firebase Setup
+### Firebase
 
-The application uses Firebase for authentication and data storage. Ensure these Android/iOS configuration files are in place:
+Configure authentication, Firestore, and Firebase Storage using your own Firebase project. Generate or update `lib/firebase_options.dart` and configure the required platform files, including:
 
 - `android/app/google-services.json`
-- Firebase iOS configuration in `ios/Runner/`
+- iOS Firebase configuration in `ios/Runner/`
 
-### Google Generative AI
+### Google Generative AI & Agora
 
-The chat assistant uses Gemini AI. Set the API key in:
+The Gemini integration is located in `lib/screens/chatbot.dart`. Configure the required Gemini and Agora credentials for your environment. Do not commit secret API keys or embed long-lived secrets in client applications. For production, route privileged API requests through a secured backend and issue Agora tokens server-side.
 
-`lib/screens/chatbot.dart` (line 59)
+---
 
-> **Security Note**: In production, use environment variables or secure storage for API keys.
+## Running Tests
 
-## Testing
-
-```bash
-# Run widget tests
+```sh
 flutter test
 
 # Run with coverage
 flutter test --coverage
 ```
 
+---
+
 ## Build & Release
 
-```bash
+```sh
 # Android APK
 flutter build apk --release
 
 # Android App Bundle
 flutter build appbundle --release
 
-# iOS
+# iOS (macOS and Xcode required)
 flutter build ios --release
 
 # Web
 flutter build web
 ```
 
+---
+
+## Privacy & Medical Disclaimer
+
+HealthHub explores medical-record protection using encryption, integrity hashing, and time-limited access controls. SHA-256 is a hashing algorithm, not encryption. Do not upload real sensitive medical data to an unverified demo environment.
+
+HealthHub is a healthcare technology project, not a clinically validated diagnostic system. AI-generated assessments, confidence scores, and medication suggestions are informational and do not replace professional medical advice. Emergency features shown in the demo are prototype workflows and should not be relied on in an actual emergency.
+
+---
+
 ## Contributing
 
-Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
+Contributions, feedback, and suggestions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines, or open an [issue](https://github.com/dakshgopani/Health-Hub/issues) to report a bug or suggest an improvement.
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+---
 
 ## Team
 
 - [Daksh Gopani](https://github.com/dakshgopani)
 - [Rudra Parmar](https://github.com/rudraparmar76)
 - [Vinit Shah](https://github.com/Vinit062006)
+
+---
+
+## License
+
+[MIT](LICENSE)
+
+<p align="center">
+  <strong>HealthHub — Your next step in care.</strong>
+</p>
